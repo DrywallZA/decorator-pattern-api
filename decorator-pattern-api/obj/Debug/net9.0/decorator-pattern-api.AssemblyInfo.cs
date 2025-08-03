@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("decorator-pattern-api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+736e4783de7ab7988f45b31a53577febdb268104")]
 [assembly: System.Reflection.AssemblyProductAttribute("decorator-pattern-api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("decorator-pattern-api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

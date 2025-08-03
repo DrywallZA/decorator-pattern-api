@@ -31,3 +31,4 @@ C:\Personal Projects\Upskill\API_DecoratorPattern\decorator-pattern-api\decorato
 C:\Personal Projects\Upskill\API_DecoratorPattern\decorator-pattern-api\decorator-pattern-api\obj\Debug\net9.0\decorator-pattern-api.pdb
 C:\Personal Projects\Upskill\API_DecoratorPattern\decorator-pattern-api\decorator-pattern-api\obj\Debug\net9.0\decorator-pattern-api.genruntimeconfig.cache
 C:\Personal Projects\Upskill\API_DecoratorPattern\decorator-pattern-api\decorator-pattern-api\obj\Debug\net9.0\ref\decorator-pattern-api.dll
+C:\Personal Projects\Upskill\API_DecoratorPattern\decorator-pattern-api\decorator-pattern-api\obj\Debug\net9.0\decorator-pattern-api.sourcelink.json

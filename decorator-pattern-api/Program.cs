@@ -18,16 +18,9 @@ internal class Program
             var httpClientFactory = serviceProvider.GetRequiredService<IHttpClientFactory>();
             var kanyeQuoter = new KanyeQuoter(httpClientFactory.CreateClient());
             return new KanyeQuoter(httpClientFactory.CreateClient());
-            // return new WisdomDecorator(kanyeQuoter);
         });
 
-        // builder.Services.AddScoped<IQuoter>(serviceProvider =>
-        // {
-        //     var httpClientFactory = serviceProvider.GetRequiredService<IHttpClientFactory>();
-        //     var kanyeQuoter = new KanyeQuoter(httpClientFactory.CreateClient());
-        //     var wisdomDecorator = new WisdomDecorator(kanyeQuoter);
-        //     return new UpperWisdomDecorator(wisdomDecorator);
-        // });
+
 
         var app = builder.Build();
 
